@@ -1,0 +1,13 @@
+[project]
+name = "agentic-recovery-and-incident-response"
+version = "0.1.0"
+description = "A minimal proof of concept for guarded, agentic pipeline recovery."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic-ai-slim[openrouter]>=2.11.0,<3",
+    "python-dotenv>=1.2.2,<2",
+]
+
+[tool.uv]
+package = false
