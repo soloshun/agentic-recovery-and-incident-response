@@ -62,5 +62,3 @@ The architecture remains vendor-agnostic: changing the model does not change the
 ## Safety boundary
 
 This code simulates remediation. A production implementation should put execution behind authenticated APIs or durable workflows, enforce rate and blast-radius limits, require human approval for consequential actions, redact sensitive evidence, keep an immutable audit trail, and escalate whenever evidence is insufficient.
-
-For a deeper implementation with configuration, incident memory, provider interfaces, CLI commands, and cookbook examples, see **Lumis SDK**.
